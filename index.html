@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - My Workspace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="dashboard">
+
+        <header class="top-header">
+            <div>
+                <p class="tagline"></p>
+                <h1>Task<span>Flow.</span></h1>
+                <p class="welcome"></p>
+            </div>
+
+            <div class="date-box">
+                <span></span>
+                <strong></strong>
+            </div>
+        </header>
+
+        <section class="">
+            <div>
+                <p></p>
+                <h2><br></h2>
+            </div>
+            <div class=""></div>
+        </section>
+
+        <section class="add-area">
+            <h2>✚ Create a New Task</h2>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What do you need to do?"
+                >
+                <button type="submit">Add Task +</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="task-area">
+            <div class="section-heading">
+                <div>
+                    <p class="tagline">YOUR ACTIVITY</p>
+                    <h2>My Tasks</h2>
+                </div>
+
+                <div class="counter">
+                    <strong id="taskCount">0</strong>
+                    <span>Total Tasks</span>
+                </div>
+            </div>
+
+            <div id="taskList" class="task-grid"></div>
+
+            <div id="emptyMessage" class="empty">
+                <span>✧</span>
+                <h3>Your space is waiting!</h3>
+                <p>Add your first task and make it happen.</p>
+            </div>
+        </section>
+
+        <footer>
+            
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
